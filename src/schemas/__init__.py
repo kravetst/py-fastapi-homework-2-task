@@ -1,5 +1,8 @@
-from schemas.movies import (
-    MovieDetailSchema,
+from .movies import (
+    MovieCreateSchema,
+    MovieUpdateSchema,
+    MovieListItemSchema,
     MovieListResponseSchema,
-    MovieListItemSchema
+    MovieOut,
+    MovieDetailSchema
 )
